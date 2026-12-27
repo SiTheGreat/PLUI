@@ -24,9 +24,49 @@
 				"HasMod |contains=Si.BC": true,
 			},
 		},
+
+      // Event Lookup
+		{
+      "Action": "EditImage",
+      "Target": "Mods/shekurika.EventLookup/button",
+      "FromFile": "compat/EventLookup/button.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=shekurika.EventLookup": true,
+			},
+		},
+		{
+      "Action": "EditImage",
+      "Target": "Mods/shekurika.EventLookup/statusCover",
+      "FromFile": "compat/EventLookup/statusCover.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=shekurika.EventLookup": true,
+			},
+		},
+
+      // GMCM
+		{
+      "Action": "EditImage",
+      "Target": "Mods/GenericModConfigMenu/ConfigButton",
+      "FromFile": "compat/GMCM/config-button.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=spacechase0.GenericModConfigMenu": true,
+			},
+		},
+		{
+      "Action": "EditImage",
+      "Target": "Mods/GenericModConfigMenu/KeyboardButton",
+      "FromFile": "compat/GMCM/keybinds-button.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=spacechase0.GenericModConfigMenu": true,
+			},
+		},
       
       // Vanilla
-      
+
       {
       "Action": "EditImage",
       "Target": "LooseSprites/Cursors_1_6",
