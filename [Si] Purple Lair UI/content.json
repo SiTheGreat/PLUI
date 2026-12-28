@@ -2,6 +2,41 @@
    "Format": "2.9.0",
    "Changes": [
 
+      // Compat
+
+      // Book Collecting
+		{
+         "Action": "EditImage",
+         "Target": "Mods/Si.BC/blankbook, Mods/Si.BC/sonatabooktexture",
+         "FromFile": "compat/BookCollecting/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=Si.BC": true,
+            },
+		},
+
+      // Event Lookup
+		{
+         "Action": "EditImage",
+         "Target": "Mods/shekurika.EventLookup/button, Mods/shekurika.EventLookup/statusCover",
+         "FromFile": "compat/EventLookup/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=shekurika.EventLookup": true,
+            },
+		},
+
+      // GMCM
+		{
+         "Action": "EditImage",
+         "Target": "Mods/GenericModConfigMenu/ConfigButton, Mods/GenericModConfigMenu/KeyboardButton",
+         "FromFile": "compat/GMCM/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=spacechase0.GenericModConfigMenu": true,
+            },
+		},
+
       // Font Smasher
       {
          "Target": "ichortower.FontSmasher/SpriteFontColors",
@@ -16,231 +51,13 @@
             "HasMod |contains=ichortower.FontSmasher": true
          }
       },
-
-
-      // Compat
-
-      // Book Collecting
-		{
-      "Action": "EditImage",
-      "Target": "Mods/Si.BC/blankbook",
-      "FromFile": "compat/BookCollecting/blankbook.png",
-      "PatchMode": "Overlay",
-			"When": {
-				"HasMod |contains=Si.BC": true,
-			},
-		},
-		{
-      "Action": "EditImage",
-      "Target": "Mods/Si.BC/sonatabooktexture",
-      "FromFile": "compat/BookCollecting/sonatabooktexture.png",
-      "PatchMode": "Overlay",
-			"When": {
-				"HasMod |contains=Si.BC": true,
-			},
-		},
-
-      // Event Lookup
-		{
-      "Action": "EditImage",
-      "Target": "Mods/shekurika.EventLookup/button",
-      "FromFile": "compat/EventLookup/button.png",
-      "PatchMode": "Overlay",
-			"When": {
-				"HasMod |contains=shekurika.EventLookup": true,
-			},
-		},
-		{
-      "Action": "EditImage",
-      "Target": "Mods/shekurika.EventLookup/statusCover",
-      "FromFile": "compat/EventLookup/statusCover.png",
-      "PatchMode": "Overlay",
-			"When": {
-				"HasMod |contains=shekurika.EventLookup": true,
-			},
-		},
-
-      // GMCM
-		{
-      "Action": "EditImage",
-      "Target": "Mods/GenericModConfigMenu/ConfigButton",
-      "FromFile": "compat/GMCM/config-button.png",
-      "PatchMode": "Overlay",
-			"When": {
-				"HasMod |contains=spacechase0.GenericModConfigMenu": true,
-			},
-		},
-		{
-      "Action": "EditImage",
-      "Target": "Mods/GenericModConfigMenu/KeyboardButton",
-      "FromFile": "compat/GMCM/keybinds-button.png",
-      "PatchMode": "Overlay",
-			"When": {
-				"HasMod |contains=spacechase0.GenericModConfigMenu": true,
-			},
-		},
       
       // Vanilla
-
       {
-      "Action": "EditImage",
-      "Target": "LooseSprites/Cursors_1_6",
-      "FromFile": "assets/Cursors_1_6.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/LanguageButtons",
-      "FromFile": "assets/LanguageButtons.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/Billboard",
-      "FromFile": "assets/Billboard.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/chatBox",
-      "FromFile": "assets/chatBox.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/ControllerMaps",
-      "FromFile": "assets/ControllerMaps.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/Cursors",
-      "FromFile": "assets/Cursors.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/Cursors2",
-      "FromFile": "assets/Cursors2.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/daybg",
-      "FromFile": "assets/daybg.png",
-	   "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/DialogBoxGreen",
-      "FromFile": "assets/DialogBoxGreen.png",
-      "PatchMode": "Overlay",
-      },
-	   {
-      "Action": "EditImage",
-      "Target": "LooseSprites/font_bold",
-      "FromFile": "assets/font_bold.png",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/font_colored",
-      "FromFile": "assets/font_colored.png",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/hoverBox",
-      "FromFile": "assets/hoverBox.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/JunimoNote",
-      "FromFile": "assets/JunimoNote.png",
-      "PatchMode": "Overlay",
-      },	
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/letterBG",
-      "FromFile": "assets/letterBG.png",
-      "PatchMode": "Overlay",
-      },	  
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/logo",
-      "FromFile": "assets/logo.png",
-      "PatchMode": "Overlay",
-      },	  
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/nightbg",
-      "FromFile": "assets/nightbg.png",
-      "PatchMode": "Overlay",
-      },	  
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/SpecialOrdersBoard",
-      "FromFile": "assets/SpecialOrdersBoard.png",
-      "PatchMode": "Overlay",
-      },      
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/tailoring",
-      "FromFile": "assets/tailoring.png",
-      "PatchMode": "Overlay",
-      },	  
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/textBox",
-      "FromFile": "assets/textBox.png",
-      "PatchMode": "Overlay",
-      },	  
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/yellowLettersLogo",
-      "FromFile": "assets/yellowLettersLogo.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/PrizeTicketMenu",
-      "FromFile": "assets/PrizeTicketMenu.png",
-      "PatchMode": "Overlay",
-		},
-		{
-      "Action": "EditImage",
-      "Target": "LooseSprites/raccoon_bundle_menu",
-      "FromFile": "assets/raccoon_bundle_menu.png",
-      "PatchMode": "Overlay",
-		},
-      {
-      "Action": "EditImage",
-      "Target": "Minigames/TitleButtons",
-      "FromFile": "assets/TitleButtons.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "Maps/MenuTiles",
-      "FromFile": "assets/MenuTiles.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/Book_Animation",
-      "FromFile": "assets/Book_Animation.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "LooseSprites/EmoteMenu",
-      "FromFile": "assets/EmoteMenu.png",
-      "PatchMode": "Overlay",
-      },
-      {
-      "Action": "EditImage",
-      "Target": "TileSheets/emotes",
-      "FromFile": "assets/emotes.png",
-      "PatchMode": "Overlay",
+         "Action": "EditImage",
+         "Target": "LooseSprites/Billboard, LooseSprites/Book_Animation, LooseSprites/chatBox, LooseSprites/ControllerMaps, LooseSprites/cowPhotos, LooseSprites/cowPhotosWinter, LooseSprites/Cursors, LooseSprites/Cursors2, LooseSprites/Cursors_1_6, LooseSprites/daybg, LooseSprites/dialogboxgreen, LooseSprites/dye_bench, LooseSprites/EmoteMenu, LooseSprites/font_bold, LooseSprites/font_colored, LooseSprites/hoverBox, LooseSprites/JojaCDForm, LooseSprites/JunimoNote, LooseSprites/LanguageButtons, LooseSprites/letterBG, LooseSprites/logo, LooseSprites/map, LooseSprites/map_fall, LooseSprites/map_summer, LooseSprites/map_winter, LooseSprites/nightbg, LooseSprites/PrizeTicketMenu, LooseSprites/raccoon_bundle_menu, LooseSprites/SpecialOrdersBoard, LooseSprites/tailoring, LooseSprites/textBox, LooseSprites/yellowLettersLogo, Maps/MenuTiles, Minigames/TitleButtons, TileSheets/emotes",
+         "FromFile": "assets/{{Target}}.png",
+         "PatchMode": "Overlay",
       },
 	]	  
 }
