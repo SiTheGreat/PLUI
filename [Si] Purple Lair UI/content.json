@@ -2,6 +2,21 @@
    "Format": "2.9.0",
    "Changes": [
 
+      // Font Smasher
+      {
+         "Target": "ichortower.FontSmasher/SpriteFontColors",
+         "Action": "EditData",
+         "Entries": {
+            "Text": "rgb(116, 223, 136)",
+            "Shadow": "rgb(57, 33, 91)",
+            "DarkShadow": "rgb(57, 33, 91)",
+            "Unselected": "rgb(116, 223, 136)"
+         },
+         "When": {
+            "HasMod |contains=ichortower.FontSmasher": true
+         }
+      },
+
 
       // Compat
 
