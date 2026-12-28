@@ -37,6 +37,17 @@
             },
 		},
 
+      // SpaceCore
+		{
+         "Action": "EditImage",
+         "Target": "spacechase0.SpaceCore/ExtraEquipmentIcon",
+         "FromFile": "compat/Spacecore/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=spacechase0.GenericModConfigMenu": true,
+            },
+		},
+
       // Font Smasher
       {
          "Target": "ichortower.FontSmasher/SpriteFontColors",
