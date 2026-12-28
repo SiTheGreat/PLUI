@@ -4,6 +4,17 @@
 
       // Compat
 
+      // Bigger Backpack
+		{
+         "Action": "EditImage",
+         "Target": "LooseSprites/JunimoNote",
+         "FromFile": "compat/BiggerBackpack/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=spacechase0.BiggerBackpack": true,
+            },
+		},
+
       // Book Collecting
 		{
          "Action": "EditImage",
@@ -12,6 +23,17 @@
          "PatchMode": "Overlay",
             "When": {
                "HasMod |contains=Si.BC": true,
+            },
+		},
+
+      // Convenient Inventory
+		{
+         "Action": "EditImage",
+         "Target": "Mods/gaussfire.ConvenientInventory/autoOrganizeIcon, Mods/gaussfire.ConvenientInventory/chestQuickStackDisabledIcon, Mods/gaussfire.ConvenientInventory/chestQuickStackEnabledIcon, Mods/gaussfire.ConvenientInventory/chestQuickStackPriority1Icon, Mods/gaussfire.ConvenientInventory/chestQuickStackPriority2Icon, Mods/gaussfire.ConvenientInventory/chestQuickStackPriority3Icon, Mods/gaussfire.ConvenientInventory/favoriteBorder, Mods/gaussfire.ConvenientInventory/favoriteCursor, Mods/gaussfire.ConvenientInventory/favoriteHighlight_0, Mods/gaussfire.ConvenientInventory/favoriteHighlight_1, Mods/gaussfire.ConvenientInventory/favoriteHighlight_2, Mods/gaussfire.ConvenientInventory/favoriteHighlight_3, Mods/gaussfire.ConvenientInventory/favoriteHighlight_4, Mods/gaussfire.ConvenientInventory/favoriteHighlight_7, Mods/gaussfire.ConvenientInventory/fillStacksQuickStackIcon, Mods/gaussfire.ConvenientInventory/quickStackIcon",
+         "FromFile": "compat/ConvenientInventory/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=gaussfire.ConvenientInventory": true,
             },
 		},
 
@@ -26,6 +48,17 @@
             },
 		},
 
+      // Font Settings
+		{
+         "Action": "EditImage",
+         "Target": "Mods/Becks723.FontSettings/export, Mods/Becks723.FontSettings/font-button, Mods/Becks723.FontSettings/font-preview-compare, Mods/Becks723.FontSettings/font-preview-normal, Mods/Becks723.FontSettings/font-tab, Mods/Becks723.FontSettings/icon-for-toolbar-icons, Mods/Becks723.FontSettings/refresh, Mods/Becks723.FontSettings/save, Mods/Becks723.FontSettings/section-box",
+         "FromFile": "compat/FontSettings/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=Becks723.FontSettings": true,
+            },
+		},
+
       // GMCM
 		{
          "Action": "EditImage",
@@ -37,6 +70,28 @@
             },
 		},
 
+      // Happy Home Designer
+		{
+         "Action": "EditImage",
+         "Target": "Mods/tlitookilakin.HappyHomeDesigner/Mail, Mods/tlitookilakin.HappyHomeDesigner/UI",
+         "FromFile": "compat/HappyHomeDesigner/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=tlitookilakin.HappyHomeDesigner": true,
+            },
+		},
+
+      // Smart Building
+		{
+         "Action": "EditImage",
+         "Target": "Mods/SmartBuilding/ToolButtons",
+         "FromFile": "compat/SmartBuilding/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=DecidedlyHuman.SmartBuilding": true,
+            },
+		},
+
       // SpaceCore
 		{
          "Action": "EditImage",
@@ -44,7 +99,40 @@
          "FromFile": "compat/Spacecore/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
             "When": {
-               "HasMod |contains=spacechase0.GenericModConfigMenu": true,
+               "HasMod |contains=spacechase0.SpaceCore": true,
+            },
+		},
+
+      // Swim Mod
+		{
+         "Action": "EditImage",
+         "Target": "FlyingTNT.Swim/OxygenBar",
+         "FromFile": "compat/SwimMod/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=FlyingTNT.Swim": true,
+            },
+		},
+
+      // Sword & Sorcery
+		{
+         "Action": "EditImage",
+         "Target": "Mods/KCC.SnS/assets/armor-bg, Mods/KCC.SnS/assets/offhand-bg, Mods/KCC.SnS/assets/shield-bg, Mods/Sword & Sorcery/GuidebookTabs",
+         "FromFile": "compat/SwordandSorcery/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=KCC.SnS": true,
+            },
+		},
+
+      // Vanilla Plus Professions
+		{
+         "Action": "EditImage",
+         "Target": "VanillaPlusProfessions/SkillBars, VanillaPlusProfessions/TalentBG, VanillaPlusProfessions/TalentSchema",
+         "FromFile": "compat/VanillaPlusProfessions/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+            "When": {
+               "HasMod |contains=KediDili.VanillaPlusProfessions": true,
             },
 		},
 
