@@ -135,6 +135,17 @@
          },
 		},
 
+      // Unlockable Bundles
+		{
+         "Action": "EditImage",
+         "Target": "UnlockableBundles/UI/BundleBook, UnlockableBundles/UI/BundleDiscoveredAnimation, UnlockableBundles/UI/BundleOverviewBG, UnlockableBundles/UI/BundleOverviewIcon",
+         "FromFile": "compat/UnlockableBundles/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+         "When": {
+            "HasMod |contains=DLX.Bundles": true,
+         },
+		},
+
       // Vanilla Plus Professions
 		{
          "Action": "EditImage",
