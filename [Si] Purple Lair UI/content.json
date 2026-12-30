@@ -152,11 +152,19 @@
       },
       
       // Vanilla
+      
       {
          "Action": "EditImage",
          "Target": "LooseSprites/Billboard, LooseSprites/Book_Animation, LooseSprites/chatBox, LooseSprites/ControllerMaps, LooseSprites/cowPhotos, LooseSprites/cowPhotosWinter, LooseSprites/Cursors, LooseSprites/Cursors2, LooseSprites/Cursors_1_6, LooseSprites/daybg, LooseSprites/dialogboxgreen, LooseSprites/dye_bench, LooseSprites/EmoteMenu, LooseSprites/font_bold, LooseSprites/font_colored, LooseSprites/hoverBox, LooseSprites/JojaCDForm, LooseSprites/JunimoNote, LooseSprites/LanguageButtons, LooseSprites/letterBG, LooseSprites/logo, LooseSprites/map, LooseSprites/map_fall, LooseSprites/map_summer, LooseSprites/map_winter, LooseSprites/nightbg, LooseSprites/PrizeTicketMenu, LooseSprites/raccoon_bundle_menu, LooseSprites/SpecialOrdersBoard, LooseSprites/tailoring, LooseSprites/textBox, LooseSprites/yellowLettersLogo, Maps/MenuTiles, Minigames/TitleButtons, TileSheets/emotes",
          "FromFile": "assets/{{Target}}.png",
          "PatchMode": "Overlay",
+      },
+
+      {
+		"Action": "EditImage",
+		"Target": "LooseSprites/Cursors",
+		"FromFile": "assets/LooseSprites/JustCursors.png",
+		"PatchMode": "Overlay",
       },
 	]	  
 }
