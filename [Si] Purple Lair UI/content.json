@@ -1,5 +1,15 @@
 {
    "Format": "2.9.0",
+
+   "ConfigSchema": {
+
+		"EnableCursors": {
+			"AllowValues": "true, false",
+			"Default": "true",
+			"Description": "Enables Bug Lair-inspired cursors. Default true."
+		},
+   },
+
    "Changes": [
 
       // Compat
@@ -10,9 +20,9 @@
          "Target": "LooseSprites/JunimoNote",
          "FromFile": "compat/BiggerBackpack/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=spacechase0.BiggerBackpack": true,
-            },
+         "When": {
+            "HasMod |contains=spacechase0.BiggerBackpack": true,
+         },
 		},
 
       // Book Collecting
@@ -32,9 +42,9 @@
          "Target": "Mods/gaussfire.ConvenientInventory/autoOrganizeIcon, Mods/gaussfire.ConvenientInventory/chestQuickStackDisabledIcon, Mods/gaussfire.ConvenientInventory/chestQuickStackEnabledIcon, Mods/gaussfire.ConvenientInventory/chestQuickStackPriority1Icon, Mods/gaussfire.ConvenientInventory/chestQuickStackPriority2Icon, Mods/gaussfire.ConvenientInventory/chestQuickStackPriority3Icon, Mods/gaussfire.ConvenientInventory/favoriteBorder, Mods/gaussfire.ConvenientInventory/favoriteCursor, Mods/gaussfire.ConvenientInventory/favoriteHighlight_0, Mods/gaussfire.ConvenientInventory/favoriteHighlight_1, Mods/gaussfire.ConvenientInventory/favoriteHighlight_2, Mods/gaussfire.ConvenientInventory/favoriteHighlight_3, Mods/gaussfire.ConvenientInventory/favoriteHighlight_4, Mods/gaussfire.ConvenientInventory/favoriteHighlight_7, Mods/gaussfire.ConvenientInventory/fillStacksQuickStackIcon, Mods/gaussfire.ConvenientInventory/quickStackIcon",
          "FromFile": "compat/ConvenientInventory/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=gaussfire.ConvenientInventory": true,
-            },
+         "When": {
+            "HasMod |contains=gaussfire.ConvenientInventory": true,
+         },
 		},
 
       // Event Lookup
@@ -43,9 +53,9 @@
          "Target": "Mods/shekurika.EventLookup/button, Mods/shekurika.EventLookup/statusCover",
          "FromFile": "compat/EventLookup/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=shekurika.EventLookup": true,
-            },
+         "When": {
+            "HasMod |contains=shekurika.EventLookup": true,
+         },
 		},
 
       // Font Settings
@@ -54,9 +64,9 @@
          "Target": "Mods/Becks723.FontSettings/export, Mods/Becks723.FontSettings/font-button, Mods/Becks723.FontSettings/font-preview-compare, Mods/Becks723.FontSettings/font-preview-normal, Mods/Becks723.FontSettings/font-tab, Mods/Becks723.FontSettings/icon-for-toolbar-icons, Mods/Becks723.FontSettings/refresh, Mods/Becks723.FontSettings/save, Mods/Becks723.FontSettings/section-box",
          "FromFile": "compat/FontSettings/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=Becks723.FontSettings": true,
-            },
+         "When": {
+            "HasMod |contains=Becks723.FontSettings": true,
+         },
 		},
 
       // GMCM
@@ -65,9 +75,9 @@
          "Target": "Mods/GenericModConfigMenu/ConfigButton, Mods/GenericModConfigMenu/KeyboardButton",
          "FromFile": "compat/GMCM/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=spacechase0.GenericModConfigMenu": true,
-            },
+         "When": {
+            "HasMod |contains=spacechase0.GenericModConfigMenu": true,
+         },
 		},
 
       // Happy Home Designer
@@ -76,9 +86,9 @@
          "Target": "Mods/tlitookilakin.HappyHomeDesigner/Mail, Mods/tlitookilakin.HappyHomeDesigner/UI",
          "FromFile": "compat/HappyHomeDesigner/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=tlitookilakin.HappyHomeDesigner": true,
-            },
+         "When": {
+            "HasMod |contains=tlitookilakin.HappyHomeDesigner": true,
+         },
 		},
 
       // Smart Building
@@ -87,9 +97,9 @@
          "Target": "Mods/SmartBuilding/ToolButtons",
          "FromFile": "compat/SmartBuilding/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=DecidedlyHuman.SmartBuilding": true,
-            },
+         "When": {
+            "HasMod |contains=DecidedlyHuman.SmartBuilding": true,
+         },
 		},
 
       // SpaceCore
@@ -98,9 +108,9 @@
          "Target": "spacechase0.SpaceCore/ExtraEquipmentIcon",
          "FromFile": "compat/Spacecore/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=spacechase0.SpaceCore": true,
-            },
+         "When": {
+            "HasMod |contains=spacechase0.SpaceCore": true,
+         },
 		},
 
       // Swim Mod
@@ -109,9 +119,9 @@
          "Target": "FlyingTNT.Swim/OxygenBar",
          "FromFile": "compat/SwimMod/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=FlyingTNT.Swim": true,
-            },
+         "When": {
+            "HasMod |contains=FlyingTNT.Swim": true,
+         },
 		},
 
       // Sword & Sorcery
@@ -120,9 +130,9 @@
          "Target": "Mods/KCC.SnS/assets/armor-bg, Mods/KCC.SnS/assets/offhand-bg, Mods/KCC.SnS/assets/shield-bg, Mods/Sword & Sorcery/GuidebookTabs",
          "FromFile": "compat/SwordandSorcery/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=KCC.SnS": true,
-            },
+         "When": {
+            "HasMod |contains=KCC.SnS": true,
+         },
 		},
 
       // Vanilla Plus Professions
@@ -131,9 +141,9 @@
          "Target": "VanillaPlusProfessions/SkillBars, VanillaPlusProfessions/TalentBG, VanillaPlusProfessions/TalentSchema",
          "FromFile": "compat/VanillaPlusProfessions/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
-            "When": {
-               "HasMod |contains=KediDili.VanillaPlusProfessions": true,
-            },
+         "When": {
+            "HasMod |contains=KediDili.VanillaPlusProfessions": true,
+         },
 		},
 
       // Font Smasher
@@ -161,10 +171,13 @@
       },
 
       {
-		"Action": "EditImage",
-		"Target": "LooseSprites/Cursors",
-		"FromFile": "assets/LooseSprites/JustCursors.png",
-		"PatchMode": "Overlay",
+         "Action": "EditImage",
+         "Target": "LooseSprites/Cursors",
+         "FromFile": "assets/LooseSprites/JustCursors.png",
+         "PatchMode": "Overlay",
+         "When": {
+            "EnableCursors": true,
+         },
       },
 	]	  
 }
