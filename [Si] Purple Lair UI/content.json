@@ -179,5 +179,13 @@
             "EnableCursors": true,
          },
       },
+
+      {
+         "Action": "EditImage",
+         "Target": "LooseSprites/Billboard, LooseSprites/ControllerMaps, LooseSprites/Cursors, LooseSprites/JojaCDForm, LooseSprites/JunimoNote, Minigames/TitleButtons",
+         "FromFile": "assets/{{Target}}_{{language}}.png",
+         "PatchMode": "Overlay",
+      },
+
 	]	  
 }
