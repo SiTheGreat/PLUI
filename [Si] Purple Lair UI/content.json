@@ -127,7 +127,7 @@
       // Sword & Sorcery
 		{
          "Action": "EditImage",
-         "Target": "Mods/KCC.SnS/assets/armor-bg, Mods/KCC.SnS/assets/offhand-bg, Mods/KCC.SnS/assets/shield-bg, Mods/Sword & Sorcery/GuidebookTabs",
+         "Target": "Mods/Sword & Sorcery/GuidebookTabs",
          "FromFile": "compat/SwordandSorcery/{{TargetWithoutPath}}.png",
          "PatchMode": "Overlay",
          "When": {
