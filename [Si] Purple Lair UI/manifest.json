@@ -4,7 +4,7 @@
 	"Description": "A user interface recolor made using shades of purple from the Mutant Bug Lair.",
 	"Version": "1.0.0",
 	"UniqueID": "Si.PLUI",
-	"UpdateKeys": [ "Nexus:" ],
+	"UpdateKeys": [ "Nexus:58179" ],
 	"ContentPackFor": {
 		"UniqueID": "Pathoschild.ContentPatcher"
 	},
