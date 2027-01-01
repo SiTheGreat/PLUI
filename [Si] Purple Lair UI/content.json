@@ -14,6 +14,17 @@
 
       // Compat
 
+      // Armory Cabinet
+		{
+         "Action": "EditImage",
+         "Target": "FF/Poplinp.ArmoryCabinet/assets/tabsprites.png",
+         "FromFile": "compat/ArmoryCabinet/{{TargetWithoutPath}}.png",
+         "PatchMode": "Overlay",
+         "When": {
+            "HasMod |contains=Poplinp.ArmoryCabinet": true,
+         },
+		},
+
       // Bigger Backpack
 		{
          "Action": "EditImage",
