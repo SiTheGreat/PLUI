@@ -1,7 +1,7 @@
 {
-	"Name": "[Si] Si's Purple Lair UI",
-	"Author": "Si",
-	"Description": "A user interface recolor made using shades of purple from the Mutant Bug Lair.",
+	"Name": "[Si] Bug Lair Purple UI",
+	"Author": "SiTheGreat",
+	"Description": "A UI recolor inspired by the lovely green and purple hues of the Mutant Bug Lair.",
 	"Version": "1.0.0",
 	"UniqueID": "Si.PLUI",
 	"UpdateKeys": [ "Nexus:58179" ],
